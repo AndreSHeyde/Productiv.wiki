@@ -392,26 +392,7 @@ docker --version
 **Description**
 Extensions that improve productivity when working on the project.
 
-Recommended extensions:
-
-* ESLint
-* Prettier
-* React Native Tools
-* Docker
-* GitLens
-* Error Lens
-* Path Intellisense
-* Python
-* Java Extension Pack
-
-Optional terminal install:
-
-```bash
-code --install-extension dbaeumer.vscode-eslint
-code --install-extension esbenp.prettier-vscode
-code --install-extension msjsdiag.vscode-react-native
-code --install-extension ms-azuretools.vscode-docker
-```
+You should be prompted to set up these extensions when you open the project.
 
 ---
 
