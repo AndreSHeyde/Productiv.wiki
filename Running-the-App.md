@@ -295,5 +295,5 @@ npx expo start
 
 # Related Documentation
 
-* **[[Developer Environment Setup](../Developer-Environment-Setup)]**
-* **[[Git Workflow](../Git-Workflow)]**
+* **[[Developer Environment Setup](./Developer-Environment-Setup)]**
+* **[[Git Workflow](./Git-Workflow)]**
