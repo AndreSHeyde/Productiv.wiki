@@ -12,7 +12,7 @@ If you are new to the project, start with the **Developer Environment Setup** gu
 
 Follow these guides in order if you are onboarding to the project.
 
-1. **[[Developer Environment Setup](https://chatgpt.com/wiki/Developer-Environment-Setup)](../../wiki/Developer-Environment-Setup)**
+1. **[[Developer Environment Setup](https://github.com/AndreSHeyde/Productiv/wiki/Developer-Environment-Setup)**
    Install all required developer tools (Node, Expo, Docker, etc).
 
 2. **[[Git Workflow](https://chatgpt.com/wiki/Git-Workflow)](../../wiki/Git-Workflow)**
