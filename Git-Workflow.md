@@ -317,7 +317,7 @@ ssh-add -l
 Switch to SSH:
 
 ```bash
-git remote set-url origin git@github.com:ORG_OR_USER/REPO_NAME.git
+git remote set-url origin git@github.com:AndreSHeyde/Productiv.git
 ```
 
 ## Wrong GitHub SSH URL format
@@ -325,7 +325,7 @@ git remote set-url origin git@github.com:ORG_OR_USER/REPO_NAME.git
 Correct format:
 
 ```txt
-git@github.com:ORG_OR_USER/REPO_NAME.git
+git@github.com:AndreSHeyde/Productiv.git
 ```
 
 (Uses a colon `:` after `github.com`, not a slash.)
