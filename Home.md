@@ -18,7 +18,7 @@ Follow these guides in order if you are onboarding to the project.
 2. **[[Git Workflow](./Git-Workflow)]**
    Learn how we create branches, commit code, and submit pull requests.
 
-3. **[[Running the Application](./Running-the-App)**
+3. **[[Running the Application](./Running-the-App)]**
    Start the mobile app and backend locally.
 
 ---
