@@ -34,7 +34,7 @@ Documentation related to the **React Native + Expo** mobile app.
 
 ---
 
-# 🖥 Backend Services
+# 🖥 Backend Services - TODO once backend setup
 
 Documentation for the **Node.js backend services**.
 
