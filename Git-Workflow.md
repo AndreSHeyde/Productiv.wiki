@@ -173,6 +173,12 @@ git checkout -b feature/add-week-view
 
 # 5. Committing Changes
 
+## Verify changes
+```bash
+npm run verify
+```
+This will run typecheck and lint check on your code. This should pass before committing any changes unless agreed otherwise.
+
 ## Check what changed
 
 ```bash
