@@ -12,10 +12,10 @@ If you are new to the project, start with the **Developer Environment Setup** gu
 
 Follow these guides in order if you are onboarding to the project.
 
-1. **[[Developer Environment Setup]](../wiki/Developer-Environment-Setup)**
+1. **[[Developer Environment Setup](/Developer-Environment-Setup)]**
    Install all required developer tools (Node, Expo, Docker, etc).
 
-2. **[[Git Workflow]](../wiki/Git-Workflow)**
+2. **[[Git Workflow](/Git-Workflow)]**
    Learn how we create branches, commit code, and submit pull requests.
 
 3. **[[Running the Application](../../wiki/Running-the-App)**
