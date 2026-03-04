@@ -18,7 +18,7 @@ Follow these guides in order if you are onboarding to the project.
 2. **[[Git Workflow](./Git-Workflow)]**
    Learn how we create branches, commit code, and submit pull requests.
 
-3. **[[Running the Application](../../wiki/Running-the-App)**
+3. **[[Running the Application](./Running-the-App)**
    Start the mobile app and backend locally.
 
 ---
@@ -27,10 +27,10 @@ Follow these guides in order if you are onboarding to the project.
 
 Documentation related to the **React Native + Expo** mobile app.
 
-* **[[Mobile Architecture](https://chatgpt.com/wiki/Mobile-Architecture)](../../wiki/Mobile-Architecture)**
-* **[[Navigation & Routing](https://chatgpt.com/wiki/Navigation)](../../wiki/Navigation)**
-* **[[State Management](https://chatgpt.com/wiki/State-Management)](../../wiki/State-Management)**
-* **[[UI Components](https://chatgpt.com/wiki/UI-Components)](../../wiki/UI-Components)**
+* **[[Mobile Architecture](./wiki/Mobile-Architecture])**
+* **[[Navigation & Routing](./Navigation)]**
+* **[[State Management](./State-Management)]**
+* **[[UI Components](./UI-Components)]**
 
 ---
 
@@ -38,10 +38,10 @@ Documentation related to the **React Native + Expo** mobile app.
 
 Documentation for the **Node.js backend services**.
 
-* **[[Backend Architecture](https://chatgpt.com/wiki/Backend-Architecture)](../../wiki/Backend-Architecture)**
-* **[[API Endpoints](https://chatgpt.com/wiki/API-Documentation)](../../wiki/API-Documentation)**
-* **[[Database](https://chatgpt.com/wiki/Database)](../../wiki/Database)**
-* **[[Local Development with Docker](https://chatgpt.com/wiki/Docker-Setup)](../../wiki/Docker-Setup)**
+* **[[Backend Architecture](./Backend-Architecture)]**
+* **[[API Endpoints](./API-Documentation)]**
+* **[[Database](./Database)]**
+* **[[Local Development with Docker](./Docker-Setup)]**
 
 ---
 
@@ -49,10 +49,10 @@ Documentation for the **Node.js backend services**.
 
 Helpful resources for working on the codebase.
 
-* **[[Developer Environment Setup](https://chatgpt.com/wiki/Developer-Environment-Setup)](../../wiki/Developer-Environment-Setup)**
-* **[[Git Workflow](https://chatgpt.com/wiki/Git-Workflow)](../../wiki/Git-Workflow)**
-* **[[Coding Standards](https://chatgpt.com/wiki/Coding-Standards)](../../wiki/Coding-Standards)**
-* **[[Debugging Guide](https://chatgpt.com/wiki/Debugging)](../../wiki/Debugging)**
+* **[[Developer Environment Setup](./Developer-Environment-Setup)]**
+* **[[Git Workflow](./Git-Workflow)]**
+* **[[Coding Standards](./Coding-Standards)]**
+* **[[Debugging Guide](./Debugging)]*
 
 ---
 
@@ -60,17 +60,17 @@ Helpful resources for working on the codebase.
 
 Information about deploying the application.
 
-* **[[Environment Variables](https://chatgpt.com/wiki/Environment-Variables)](../../wiki/Environment-Variables)**
-* **[[Build Process](https://chatgpt.com/wiki/Build-Process)](../../wiki/Build-Process)**
-* **[[Release Process](https://chatgpt.com/wiki/Release-Process)](../../wiki/Release-Process)**
+* **[[Environment Variables](./Environment-Variables)]**
+* **[[Build Process](./Build-Process)]**
+* **[[Release Process](./Release-Process)]**
 
 ---
 
 # 📚 Additional Resources
 
-* **[[Architecture Overview](https://chatgpt.com/wiki/Architecture-Overview)](../../wiki/Architecture-Overview)**
-* **[[Feature Roadmap](https://chatgpt.com/wiki/Roadmap)](../../wiki/Roadmap)**
-* **[[Glossary](https://chatgpt.com/wiki/Glossary)](../../wiki/Glossary)**
+* **[[Architecture Overview](./Architecture-Overview)]**
+* **[[Feature Roadmap](./Roadmap)]**
+* **[[Glossary](./Glossary)]**
 
 ---
 
