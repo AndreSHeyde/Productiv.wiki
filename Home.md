@@ -27,7 +27,7 @@ Follow these guides in order if you are onboarding to the project.
 
 Documentation related to the **React Native + Expo** mobile app.
 
-* **[[Mobile Architecture](./wiki/Mobile-Architecture])**
+* **[[Mobile Architecture](./wiki/Mobile-Architecture])]**
 * **[[Navigation & Routing](./Navigation)]**
 * **[[State Management](./State-Management)]**
 * **[[UI Components](./UI-Components)]**
@@ -52,7 +52,7 @@ Helpful resources for working on the codebase.
 * **[[Developer Environment Setup](./Developer-Environment-Setup)]**
 * **[[Git Workflow](./Git-Workflow)]**
 * **[[Coding Standards](./Coding-Standards)]**
-* **[[Debugging Guide](./Debugging)]*
+* **[[Debugging Guide](./Debugging)]**
 
 ---
 
